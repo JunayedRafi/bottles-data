@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "AquaPure Git",
+    "capacity_ml": 750,
+    "material": "Steel",
+    "price_usd": 20,
+    "weight_g": 320,
+    "use_duration_hours": 12,
+    "hot_cold_safe": true,
+    "image_url": "https://example.com/images/aquapure.jpg"
+  },
+  {
+    "id": 2,
+    "name": "EcoSip",
+    "capacity_ml": 500,
+    "material": "Glass",
+    "price_usd": 12,
+    "weight_g": 420,
+    "use_duration_hours": 0,
+    "hot_cold_safe": false,
+    "image_url": "https://example.com/images/ecosip.jpg"
+  },
+  {
+    "id": 3,
+    "name": "HydroQuest",
+    "capacity_ml": 1000,
+    "material": "Plastic",
+    "price_usd": 15,
+    "weight_g": 260,
+    "use_duration_hours": 0,
+    "hot_cold_safe": false,
+    "image_url": "https://example.com/images/hydroquest.jpg"
+  },
+  {
+    "id": 4,
+    "name": "ThermaPlus",
+    "capacity_ml": 350,
+    "material": "Steel",
+    "price_usd": 25,
+    "weight_g": 260,
+    "use_duration_hours": 24,
+    "hot_cold_safe": true,
+    "image_url": "https://example.com/images/thermaplus.jpg"
+  },
+  {
+    "id": 5,
+    "name": "PocketHydro",
+    "capacity_ml": 300,
+    "material": "Aluminum",
+    "price_usd": 8,
+    "weight_g": 150,
+    "use_duration_hours": 0,
+    "hot_cold_safe": false,
+    "image_url": "https://example.com/images/pockethydro.jpg"
+  }
+]
